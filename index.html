@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página HTML de Ejemplo</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <main class="container">
+
+        <section class="s1">
+            <div>
+                <h1>Bienvenidos a mi Página</h1>
+                <p>Párrafo de ejemplo</p>
+            </div>
+
+            <p>
+                Este es un párrafo de ejemplo para demostrar
+                la estructura de un documento HTML.
+            </p>
+
+            <img class="laptop" src="laptop.png" alt="Imagen de laptop">
+        </section>
+
+        <section class="s2">
+            <h2>Otra Sección</h2>
+            <p>Este es otro párrafo de una sección diferente.</p>
+
+            <img
+                class="cafe-img"
+                srcset="
+                    cafe-400w.avif 400w,
+                    cafe-600w.avif 600w,
+                    cafe-800w.avif 800w,
+                    cafe-1000w.avif 1000w,
+                    cafe-1200w.avif 1200w,
+                    cafe-1600w.avif 1600w,
+                    cafe-2000w.avif 2000w
+                "
+                sizes="
+                    (max-width: 400px) 400px,
+                    (max-width: 600px) 600px,
+                    (max-width: 800px) 800px,
+                    (max-width: 1000px) 1000px,
+                    (max-width: 1200px) 1200px,
+                    (max-width: 1600px) 1600px,
+                    (min-width: 1601px) 2000px
+                "
+                src="cafe.png"
+                alt="Imagen de un café capuccino caliente con arte en foam"
+                width="2500"
+                height="2500"
+            />
+        </section>
+
+        <section>
+            <video width="600" autoplay loop muted>
+                <source src="coverr-close-up-of-the-tamping-process-6214-1080p.mp4" type="video/mp4">
+            </video>
+        </section>
+
+        <section class="h-screen bg-green-900 flex justify-center items-center">
+            <h3 class="text-white text-4xl font-bold animate-spin">TAILWIND</h3>
+        </section>
+
+        <section class="h-screen bg-cyan-500">
+            <div class="h-50 bg-cyan-900">
+                <h3 class="text-white">TAILWIND</h3>
+            </div>
+
+            <div class="h-50 bg-cyan-300">
+                <h3 class="text-cyan-900">HOLA</h3>
+            </div>
+        </section>
+
+        <div class="terminal-loader">
+  <div class="terminal-header">
+    <div class="terminal-title">Status</div>
+    <div class="terminal-controls">
+      <div class="control close"></div>
+      <div class="control minimize"></div>
+      <div class="control maximize"></div>
+    </div>
+  </div>
+  <div class="text">Loading...</div>
+</div>
+
+    </main>
+</body>
+</html>
